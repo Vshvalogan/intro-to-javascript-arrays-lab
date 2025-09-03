@@ -58,7 +58,7 @@ Complete Exercise 4 in the space below:
 */
 
 
-favFood = foods[1];
+let favFood = foods[1];
 
 console.log('Exercise 4 result:', favFood);
 
@@ -127,7 +127,7 @@ Exercise 8: Finding an index
 Complete Exercise 8 in the space below:
 */
 
-soyIdx = foods.indexOf("tofu")
+let soyIdx = foods.indexOf("tofu")
 
 console.log('Exercise 8 result:', soyIdx);
 
@@ -145,7 +145,7 @@ Note: The final result should log as:
 Complete Exercise 9 in the space below:
 */
 
-
+let allFoods = foods.join("->");
 
 console.log('Exercise 9 result:', allFoods);
 
@@ -162,6 +162,7 @@ Exercise 10: Check for an element
 Complete Exercise 10 in the space below:
 */
 
+let hasSoup = foods.includes("soup");
 
 
 console.log('Exercise 10 result:', hasSoup);
@@ -293,7 +294,7 @@ Complete Exercise 15 in the space below:
 
 let total =0;
 for (let i =0;i<numArrays.length;i++){
-    for (let j= 0;j<numArrays[i].lenght;j++){
+    for (let j= 0;j<numArrays[i].length;j++){
         total += numArrays[i][j];
     }
 }
